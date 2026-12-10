@@ -6,6 +6,19 @@ Installers for Wambach Audio plugins.
   Silicon and Intel Macs, macOS 11 or later.
 - **Windows** (`.exe`): VST3 and standalone app. 64-bit Windows.
 
+## Channel Strips
+
+Ten channel strips, each a chain of classic analog units modelled from their
+manuals and schematics, laid out left to right in signal order: Kick In, Kick
+Out, Snare Top, Snare Bottom, Toms (with a keyed gate), Drum Bus, and four male
+vocal chains (Male Vocal, Rock, R&B and Pop). Every unit has its own bypass;
+each strip has oversampling, auto-gain, A/B compare, dry/wet and 12 factory
+presets. One installer includes all ten.
+
+<img src="images/channel-strips.png" alt="Channel Strips" width="600">
+
+[ChannelStrips-mac.pkg](https://github.com/scwambach/wambach-audio-releases/releases/download/channel-strips-latest/ChannelStrips-mac.pkg) | [ChannelStrips-win.exe](https://github.com/scwambach/wambach-audio-releases/releases/download/channel-strips-latest/ChannelStrips-win.exe)
+
 ## Cut It
 
 A noise reducer for steady background noise such as tape hiss, air
