@@ -94,6 +94,18 @@ meters side by side.
 
 [Referencer-mac.pkg](https://github.com/scwambach/wambach-audio-releases/releases/download/referencer-latest/Referencer-mac.pkg) | [Referencer-win.exe](https://github.com/scwambach/wambach-audio-releases/releases/download/referencer-latest/Referencer-win.exe)
 
+## Reverse Vampire
+
+A drum bleed reducer: put it on every drum track and it turns down the other
+drums in each close mic (hat and cymbals in the snare, snare in the kick,
+everything in the toms), aiming for less bleed that still sounds natural.
+Works with ARA hosts (Studio One, Cubase, Reaper) and, in Logic, by hearing
+the kit on one play-through.
+
+<img src="images/reverse-vampire.png" alt="Reverse Vampire" width="600">
+
+[ReverseVampire-mac.pkg](https://github.com/scwambach/wambach-audio-releases/releases/download/reverse-vampire-latest/ReverseVampire-mac.pkg) | [ReverseVampire-win.exe](https://github.com/scwambach/wambach-audio-releases/releases/download/reverse-vampire-latest/ReverseVampire-win.exe)
+
 ## Room Mics
 
 Room microphones for close-miked drums, guitar and vocals. Each drum gets its
