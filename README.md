@@ -54,7 +54,7 @@ A dynamic EQ you draw right on a live spectrum. Place up to 24 bands by
 hand, make any of them dynamic, and see where two tracks are fighting over
 the same frequencies.
 
-<img src="images/lil-freq.jpg" alt="lil-freq" width="600">
+<img src="images/lil-freq.png" alt="lil-freq" width="600">
 
 [lil-freq-mac.pkg](https://github.com/scwambach/wambach-audio-releases/releases/download/lil-freq-latest/lil-freq-mac.pkg) | [lil-freq-win.exe](https://github.com/scwambach/wambach-audio-releases/releases/download/lil-freq-latest/lil-freq-win.exe)
 
@@ -180,6 +180,15 @@ recording. The installer also installs the drum sample library (about
 
 [WADrummer-mac.pkg](https://github.com/scwambach/wambach-audio-releases/releases/download/wa-drummer-latest/WADrummer-mac.pkg) | [WADrummer-win.exe](https://github.com/scwambach/wambach-audio-releases/releases/download/wa-drummer-latest/WADrummer-win.exe)
 
+## WA Dynamic EQ
+
+(Formerly WambOxford Dynamic EQ.) A five-band dynamic EQ: each band can boost or cut only when the signal
+crosses its threshold, with an optional external sidechain.
+
+<img src="images/wa-dynamic-eq.png" alt="WA Dynamic EQ" width="600">
+
+[WADynamicEQ-mac.pkg](https://github.com/scwambach/wambach-audio-releases/releases/download/wa-dynamic-eq-latest/WADynamicEQ-mac.pkg) | [WADynamicEQ-win.exe](https://github.com/scwambach/wambach-audio-releases/releases/download/wa-dynamic-eq-latest/WADynamicEQ-win.exe)
+
 ## WambEcho
 
 A vintage tape echo with four switchable tape heads, wow and flutter,
@@ -190,14 +199,5 @@ values.
 <img src="images/wamb-echo.png" alt="WambEcho" width="600">
 
 [WambEcho-mac.pkg](https://github.com/scwambach/wambach-audio-releases/releases/download/wamb-echo-latest/WambEcho-mac.pkg) | [WambEcho-win.exe](https://github.com/scwambach/wambach-audio-releases/releases/download/wamb-echo-latest/WambEcho-win.exe)
-
-## WambOxford Dynamic EQ
-
-A five-band dynamic EQ: each band can boost or cut only when the signal
-crosses its threshold, with an optional external sidechain.
-
-<img src="images/wamboxford-dynamic-eq.png" alt="WambOxford Dynamic EQ" width="600">
-
-[WambOxfordDynamicEQ-mac.pkg](https://github.com/scwambach/wambach-audio-releases/releases/download/wamboxford-dynamic-eq-latest/WambOxfordDynamicEQ-mac.pkg) | [WambOxfordDynamicEQ-win.exe](https://github.com/scwambach/wambach-audio-releases/releases/download/wamboxford-dynamic-eq-latest/WambOxfordDynamicEQ-win.exe)
 
 Older versions are listed on the [Releases](https://github.com/scwambach/wambach-audio-releases/releases) page.
