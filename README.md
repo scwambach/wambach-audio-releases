@@ -76,9 +76,14 @@ standalone app.
 
 ## Make Big
 
-An all-in-one mastering processor. Seven modules in signal order (Input,
-EQ, Dynamics, Glue, Width, Color and Loud) with full metering, plus a live
-view of the reactive EQ on the EQ page.
+A mastering rack for rock, built to get loud and stay clear. Five units in
+any order (Corrective EQ, Bus Compressor, Color, Tone EQ and Limiter), a
+parallel loop and a true-peak output stage. Simple shows the limiter's
+waveform and five big knobs; Advanced shows every control. Learn sets the
+compression and loudness from the loudest part of your song, and Compare
+plays the master and the original at the same loudness. Version 3 replaces
+Make Big 2 and can't open its settings: songs made with 2.x need the
+[2.2.0 installer](https://github.com/scwambach/wambach-audio-releases/releases/tag/make-big-v2.2.0).
 
 <img src="images/make-big.png" alt="Make Big" width="600">
 
